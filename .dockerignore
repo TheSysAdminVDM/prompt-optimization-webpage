@@ -1,0 +1,27 @@
+# Root .dockerignore - Applied to all Docker builds
+.git
+.gitignore
+.dockerignore
+.env
+.env.local
+.env.*.local
+node_modules
+npm-debug.log
+yarn-error.log
+.DS_Store
+*.md
+.vscode
+.idea
+.eslintignore
+coverage
+.nyc_output
+dist
+build
+.next
+out
+.cache
+temp
+tmp
+__pycache__
+*.pyc
+.pytest_cache
